@@ -5,7 +5,7 @@
 <br><br><b>Importing modules</b>
 <br>`require` and `import` differences
 <br><br>
-**[Variables and hints](3.5-Hints-and-types)**
+**[Variables and hints](3.5-Variables-and-hints)**
 <br>Exporting and hints to use in the editor
 <br><br><b>Signals</b>
 <br>Exporting and using signals through scripts and the editor
