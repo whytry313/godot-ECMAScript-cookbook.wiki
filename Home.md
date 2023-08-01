@@ -1,6 +1,6 @@
 ## Summary
 
-<br><br><b>Using ECMAScript</b>
+<br><br><b>Using Godot ECMAScript module</b>
 <br>Local and script variables, `_ready`, `_process` and `get_node` and other basic methods to get started |
 <br><br><b>Creating elements</b>
 <br>How to use the `new` constructor and how to find Godot's elements
