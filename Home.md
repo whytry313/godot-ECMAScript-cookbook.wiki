@@ -1,5 +1,5 @@
 <br><br><b>Using Godot ECMAScript module</b>
-<br>Local and script variables, `_ready`, `_process` and `get_node` and other basic methods to get started |
+<br>Creating scripts, `_ready`, `_process`, variables, `get_node` and other basic methods to get started
 <br><br><b>Creating elements</b>
 <br>How to use the `new` constructor and how to find Godot's elements
 <br><br><b>Importing modules</b>
