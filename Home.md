@@ -3,6 +3,7 @@
     <img width="120" src="https://github.com/why-try313/godot-ECMAScript-cookbook/blob/master/wiki-images/godotJS-logo.png" alt="Godot JS">
     <br><br>
 </p>
+
 <br><br><b>Using Godot ECMAScript module</b>
 <br>Creating scripts, `_ready`, `_process`, variables, `get_node` and other basic methods to get started
 <br><br><b>Creating elements</b>
