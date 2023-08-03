@@ -7,7 +7,8 @@
 <br><br>
 **[Using Godot ECMAScript module](3.5-‐-01-Getting-started)**
 <br>Creating scripts, `_ready`, `_process`, variables, `get_node` and other basic methods to get started
-<br><br><b>Creating elements</b>
+<br><br>
+**[Creating elements](3.5-‐-02-Creating-Elements)**
 <br>How to use the `new` constructor and how to find Godot's elements
 <br><br>
 **[Variables and hints](3.5-‐-03-Variables-and-hints)**
