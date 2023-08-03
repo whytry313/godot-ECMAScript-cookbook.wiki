@@ -16,7 +16,8 @@
 <br><br>
 **[Signals](3.5-‐-04-Signals)**
 <br>Exporting and using signals through scripts and the editor
-<br><br><b>Importing modules</b>
+<br><br>
+**[Importing modules](3.5-‐-05-Importing-modules)**
 <br>`require` and `import` differences
 <br><br><b>Tooled scripts</b>
 <br>Using the @tool magic key
