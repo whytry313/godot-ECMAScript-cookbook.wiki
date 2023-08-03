@@ -11,7 +11,7 @@
 **[Creating elements](3.5-‐-02-Creating-Elements)**
 <br>How to use the `new` constructor and how to find Godot's elements
 <br><br>
-**[Variables and hints](3.5-‐-03-Variables-and-hints)**
+**[Property variables and hints](3.5-‐-03-Property-variables-and-hints)**
 <br>Exporting variables and setting hints to use in the editor
 <br><br>
 **[Signals](3.5-‐-04-Signals)**
