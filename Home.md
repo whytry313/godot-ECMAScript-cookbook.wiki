@@ -20,6 +20,6 @@
 **[Importing modules](3.5-‐-05-Importing-modules)**
 <br>`require` and `import` differences
 <br><br><b>Tooled scripts</b>
-<br>Using the @tool magic key
+<br>Using the `@tool` magic key
 <br><br><b>Singletons</b>
 <br>Create and use a singleton
