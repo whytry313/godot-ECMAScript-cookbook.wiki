@@ -24,3 +24,9 @@
 <br>Using the `@tool` magic key
 <br><br><b>Singletons</b>
 <br>Create and use a singleton
+
+<br><br>
+> Page missing?<br>
+> Noticed a typo?<br>
+> Confusing content?<br>
+> Feel free to open an  [🔗 issue](https://github.com/why-try313/godot-ECMAScript-cookbook/issues) and I'll fix it as soon as possible! 
