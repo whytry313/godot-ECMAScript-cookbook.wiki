@@ -22,7 +22,8 @@
 <br><br>
 **[Tooled scripts](3.5-‐-06-Tooled-scripts)**
 <br>Using the `@tool` magic key
-<br><br><b>Singletons</b>
+<br><br>
+**[Singletons](3.5-‐-07-Singletons)**
 <br>Create and use a singleton
 
 <br><br>
