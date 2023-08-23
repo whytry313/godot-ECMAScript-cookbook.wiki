@@ -25,6 +25,9 @@
 <br><br>
 **[Singletons](3.5-‐-07-Singletons)**
 <br>Create and use a singleton
+<br><br>
+**[Q&A](Q&A)**
+<br>Avoid getting stuck searching for hours how to solve a simple problem
 
 <br><br>
 > Page missing?<br>
