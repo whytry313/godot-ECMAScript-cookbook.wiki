@@ -3,8 +3,8 @@
 To duplicate an object and avoid binding errors, you need to remove its script with `set_script()`
 
 ```Javascript
-    const objWithScript = this.duplicate();
-    objWithScript.set_script(null); // Or set a new script
+    const objWithoutScript = this.duplicate();
+    objWithoutScript.set_script(null); // Or set a new script
 ```
 
 <br>
