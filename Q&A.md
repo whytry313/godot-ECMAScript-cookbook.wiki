@@ -33,6 +33,6 @@ In order to revert, pass a `null` material to let the `MeshInstace` set back its
             }
         }
     };
-    // To unset the metrial override, pass a null material
+    // To unset the material override, pass a null material
     treeWalker(object, myMaterial);
 ```
