@@ -36,3 +36,19 @@ In order to revert, pass a `null` material to let the `MeshInstace` set back its
     // To unset the material override, pass a null material
     treeWalker(object, myMaterial);
 ```
+<br>
+<br>
+
+### How to export a curve?
+As I encountered this problem many times, I though it would be helpful to talk about it.
+Exporting a curve can be tricky, setting a `godot.TYPE_REAL` as `type` won't work, exporting a plain `godot.Curve` won't store it, and not setting a default value will end up in a `float` slider.
+<br>
+Here's how to export a curve without errors:
+
+```Javascript
+    godot.register_property(myClass, "myVar", {
+        type: Number, // For some reason Number works
+        hint: godot.PROPERTY_HINT_EXP_EASING, // Hint for exponential easing function
+        default: new godot.Curve() // Important to declare
+    });
+```
