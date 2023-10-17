@@ -5,6 +5,12 @@
 </p>
 
 <br><br>
+
+If you'd like an alternative source of documentation you can head to the github page of this project:<br>
+[🏷️ Alpha: https://geequlim.github.io/ECMAScript/](https://geequlim.github.io/ECMAScript/)
+
+
+<br><br>
 **[Using Godot ECMAScript module](3.5-‐-01-Getting-started)**
 <br>Creating scripts, `_ready`, `_process`, variables, `get_node` and other basic methods to get started
 <br><br>
